@@ -14,7 +14,7 @@ There are two ways to use them: via Docker or locally.
 * [Docker](https://docs.docker.com/get-docker/) version `24.0.4` or higher
 * [Docker-Compose](https://docs.docker.com/compose/install/) version `1.29.0` or higher
 
-## Procedure
+## Steps
 Once the prerequisites are met, execute the following commands in the console:
 
 
@@ -29,14 +29,14 @@ The passwords and the user for the database can be modified in the docker-compos
 *Note: Docker Compose might need to be executed with sudo in Ubuntu systems*
 
 # Local Installation
-The local installation is described for the Ubuntu 22.04 operating system, although it can also be performed on Windows 10 following its respective procedure.
+The local installation is described for the Ubuntu 22.04 operating system, although it can also be performed on Windows 10 following its respective steps.
 
 ## Prerequisites
 * [Node.js](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04) version `v18.13.0` or higher
 * [npm](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04) version `8.5.1` or higher
 * [MySQL](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04) version `8.0.33` or higher
 
-## Procedure
+## Steps
 Once the prerequisites are met, it is first necessary to start the MySQL database with the preset data. For this, first you need to clone the repository:
 
 ```shell
