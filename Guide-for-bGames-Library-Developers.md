@@ -1,4 +1,3 @@
-# Guide for bGames Library Developers
 [![es](https://img.shields.io/badge/lang-es-green.svg)](./Inicio)
 [![en](https://img.shields.io/badge/lang-en-blue.svg)](./Home)
 
