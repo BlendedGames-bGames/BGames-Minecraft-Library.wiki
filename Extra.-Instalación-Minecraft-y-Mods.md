@@ -1,5 +1,5 @@
-[![es](https://img.shields.io/badge/lang-en-green.svg)](./Extra.-Instalación-Minecraft-y-Mods)
-[![en](https://img.shields.io/badge/lang-es-blue.svg)](./Extra.-Minecraft-and-Mods-Installation-Tutorial)
+[![es](https://img.shields.io/badge/lang-es-green.svg)](./Extra.-Instalación-Minecraft-y-Mods)
+[![en](https://img.shields.io/badge/lang-en-blue.svg)](./Extra.-Minecraft-and-Mods-Installation-Tutorial)
 
 ## Prerrequisitos
 Java 17 instalado.
