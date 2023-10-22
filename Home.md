@@ -7,5 +7,3 @@ This wiki aims to provide an overview of bGames and how to integrate it into you
 2. #### [Initializing the work environment](./2.-Initializing-the-work-environment) 
 3. #### [Library documentation](./3.-Library-documentation)
 
-
-Updated for version: 1.0.4-1.19.2
