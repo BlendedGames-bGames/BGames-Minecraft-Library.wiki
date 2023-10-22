@@ -29,7 +29,7 @@ Open the installer and follow the usual installation process, as you would with 
 ### Necessary Files Download
 Visit the [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.19.2.html) website and download the latest 1.19.2 installer. Then, go to the [bGames Library](https://www.curseforge.com/minecraft/mc-mods/bgames-library/files) page and download the most recent version that contains "Forge" and "1.19.2" in its name. Repeat the process with [bGames Example Mod](https://www.curseforge.com/minecraft/mc-mods/bgames-example-mod/files). 
 
-*Important: If for any reason you can't find the files on CurseForge, you can download from Github: [bGames Library](https://github.com/Gsimken/BGames-Minecraft-Library/releases), [bGames Example Mod](https://github.com/Gsimken/BGames-Example-Mod/releases).*
+*Important: If for any reason you can't find the files on CurseForge, you can download from Github: [bGames Library](https://github.com//BlendedGames-bGames/BGames-Minecraft-Library/releases), [bGames Example Mod](https://github.com/BlendedGames-bGames/BGames-Example-Mod/releases).*
 
 Next, open Minecraft, go to "Installations," press "New Installation," and select version 1.19.2. Click "Create" and, when hovering over the profile created, select "Play." This will download the necessary Minecraft files. Once Minecraft opens, close it.
 
@@ -60,7 +60,7 @@ Go to the [Fabric](https://fabricmc.net/use/installer/) page and download the in
 
  and download the most recent version that contains "Fabric" and "1.19.2" in its name. Repeat the process with [bGames Example Mod](https://www.curseforge.com/minecraft/mc-mods/bgames-example-mod/files).
 
-*Important: If for any reason you can't find the files on CurseForge, you can download from Github: [bGames Library](https://github.com/Gsimken/BGames-Minecraft-Library/releases), [bGames Example Mod](https://github.com/Gsimken/BGames-Example-Mod/releases).*
+*Important: If for any reason you can't find the files on CurseForge, you can download from Github: [bGames Library](https://github.com//BlendedGames-bGames/BGames-Minecraft-Library/releases), [bGames Example Mod](https://github.com/BlendedGames-bGames/BGames-Example-Mod/releases).*
 
 In Fabric, it's also necessary to use [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files?version=1.19.2). Download the most recent version for Minecraft 1.19.2.
 
