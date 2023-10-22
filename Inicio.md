@@ -7,4 +7,3 @@ Este wiki tiene como objetivo proporcionar una visión general de lo que es bGam
 1. #### [Instalación del ambiente de pruebas de bGames](https://github.com/BlendedGames-bGames/bGames-dev-services)
 2. #### [Inicialización del ambiente de trabajo](./2.-Ambiente-de-trabajo-biblioteca) 
 3. #### [Documentación de la biblioteca](./3.-Documentación-biblioteca)
-Actualizado para la versión: 1.0.4-1.19.2 
