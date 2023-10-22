@@ -1,3 +1,6 @@
+[![es](https://img.shields.io/badge/lang-es-blue.svg)](./Extra.-Instalación-Minecraft-y-Mods)
+[![en](https://img.shields.io/badge/lang-en-green.svg)](./Extra.-Minecraft-and-Mods-Installation-Tutorial)
+
 The following guide contains images in Spanish due to an oversight when taking the screenshots. However, the text will be provided in English.
 
 ## Prerequisites
